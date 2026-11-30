@@ -1,7 +1,5 @@
-﻿{
-    "phien_ban":  "1.5.0",
-    "ghi_chu":  "- Ap dung Quy che chon mau Bac Dau (01/2026-QCCM): trong yeu Dieu 5 (lam tron nghin, dot 1 dung uoc ca nam x than trong), he so R thang 10 bac + 2 o VACPA, MUS/Ngau nhien theo KEY MST+nam, xuat file Thu nghiem kiem soat gop 6 sheet C111/C121/C141 dong bo 2 chieu.",
-    "setup":  "KiemToanBCTC-Setup-1.5.0.exe",
-    "sha256":  "ef4f33bb6c963b7c6e6b41aaca4fe3b488d5ae1c03b6e7d8b7259df2deee244e",
-    "co_lon":  16743384
-}
+ "phien_ban":  "1.5.1",
+    "ghi_chu":  "- Doc bang XNT co cot Thang (T01/2026...) do tung thang len D553 (giu nguyen XNT gop ca ky, tranh cong trung ton DK/CK); chuan hoa duong ke ngang net lien manh duoi tieu de va tren dong Tong tren moi GLV.",
+    "setup":  "KiemToanBCTC-Setup-1.5.1.exe",
+    "sha256":  "42937f3ace118e833d89cdca8c982104a052fab91c0b1dc030aae5756ce145ea",
+    "co_lon":  17128696
