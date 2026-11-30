@@ -1,7 +1,7 @@
 {
-    "phien_ban":  "1.5.1",
-    "ghi_chu":  "- Doc bang XNT co cot Thang (T01/2026...) do tung thang len D553 (giu nguyen XNT gop ca ky, tranh cong trung ton DK/CK); chuan hoa duong ke ngang net lien manh duoi tieu de va tren dong Tong tren moi GLV.",
-    "setup":  "KiemToanBCTC-Setup-1.5.1.exe",
-    "sha256":  "42937f3ace118e833d89cdca8c982104a052fab91c0b1dc030aae5756ce145ea",
-    "co_lon":  17128696
+    "phien_ban":  "1.8.0",
+    "ghi_chu":  "- Tien ich Tong hop y kien kiem toan (B410) theo thu tu tuy chon, giu Shape/Picture/EMF va luu de file chinh; luong Tao NKC mau chuan tu file tho va tu dung CDFS tu He thong TK; tu dong don Name rac tren moi file Excel.",
+    "setup":  "KiemToanBCTC-Setup-1.8.0.exe",
+    "sha256":  "736014afa4e95edf01b7469423b0a3d93b0c0aaae0b9cd8aa227ad522919db63",
+    "co_lon":  17184256
 }
