@@ -1,5 +1,7 @@
- "phien_ban":  "1.5.1",
+{
+    "phien_ban":  "1.5.1",
     "ghi_chu":  "- Doc bang XNT co cot Thang (T01/2026...) do tung thang len D553 (giu nguyen XNT gop ca ky, tranh cong trung ton DK/CK); chuan hoa duong ke ngang net lien manh duoi tieu de va tren dong Tong tren moi GLV.",
     "setup":  "KiemToanBCTC-Setup-1.5.1.exe",
     "sha256":  "42937f3ace118e833d89cdca8c982104a052fab91c0b1dc030aae5756ce145ea",
     "co_lon":  17128696
+}
