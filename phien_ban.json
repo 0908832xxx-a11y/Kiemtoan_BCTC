@@ -1,0 +1,7 @@
+{
+ "phien_ban": "1.4.0",
+ "ghi_chu": "- Tự kiểm tra cập nhật: mở phần mềm tự kiểm tra bản mới trên GitHub; có bản mới thì báo, bấm Có để tải, kiểm mã SHA-256 và cài.\n- Tiện ích → Kiểm tra cập nhật phần mềm.\n- Gồm toàn bộ nội dung bản 1.3.0: bộ GLV mẫu đi kèm (Tiện ích → Bộ GLV mẫu; Tạo Hồ sơ mới tạo thư mục GLV từ mẫu); E 383 tách thuế XK/NK trên TK 3333, ẩn sắc thuế không phát sinh, bỏ khối Kế toán/XNK/Chênh lệch.",
+ "setup": "ban_phat_hanh/KiemToanBCTC-Setup-1.4.0.exe",
+ "sha256": "74e8e2b4b3496c6dc65f57c4917c7bd8d55b43e9bd7e1040756046c9d560197c",
+ "co_lon": 16789460
+}
