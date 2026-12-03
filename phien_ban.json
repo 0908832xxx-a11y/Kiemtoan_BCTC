@@ -1,7 +1,7 @@
 {
   "phien_ban": "1.11.1",
   "ghi_chu": "- Sửa Thực hiện lại GLV: không chép lại giá trị do phần mềm tự ghi (ADD, Ghi chú *10, nhận xét, mẫu *90/*91).\n- Bản gốc .bak tự làm mới theo phiên bản và GLV mẫu hiện hành; vẫn giữ phần KTV sửa tay.\n- Chỉ lưu bản _truoc_lam_lai_ khi có phần KTV sửa; dọn file tạm khi lỗi.",
-  "setup": "ban_phat_hanh/KiemToanBCTC-Setup-1.11.1.exe",
+  "setup": "KiemToanBCTC-Setup-1.11.1.exe",
   "sha256": "71f7c589b03e25816f1fef8fb11ff8e9c070dda28da11c2708ceda09d5156b96",
   "co_lon": 15732581
 }
