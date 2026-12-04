@@ -1,0 +1,7 @@
+{
+  "phien_ban": "1.17.0",
+  "ghi_chu": "E400 đối chiếu lương với thuế TNCN và bảo hiểm phần người lao động, 334 dư Nợ; E300 tự kiểm tra đã nộp thuế GTGT tăng do tờ khai bổ sung; F120 đối chiếu lãi kết chuyển 421 với LNST; tách mã giao diện thành các phần nhỏ. Gồm 1.16.0 (nhớ NKC, dọn code) và 1.15.x.",
+  "setup": "KiemToanBCTC-Setup-1.17.0.exe",
+  "sha256": "b09a9e9bba3be3bcece0f18493808c3dc0ca3fa1d8579d030610044e776f29ec",
+  "co_lon": 17226710
+}
