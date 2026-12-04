@@ -1,7 +1,0 @@
-{
-  "phien_ban": "1.17.1",
-  "ghi_chu": "Sửa: đọc tờ khai quyết toán TNDN XML (năm, phụ lục 03-1A) – hết lỗi dừng E300 và sai số E 382; kiểm tra cập nhật không còn lỗi 403; chữ tiếng Việt dạng chuẩn, F191 ghi đúng số CLTG; hết tô tím nhầm bảng mẫu khi Thực hiện lại; định dạng cột theo tiêu đề (Ngày dd/mm/yyyy…); Rà soát NV mở kết quả đã lưu + nút Rà soát lại.",
-  "setup": "KiemToanBCTC-Setup-1.17.1.exe",
-  "sha256": "67282b87b94a69c7b9f7996b280ba0aad72d54f0a7a4e8912420bc9b15a222f5",
-  "co_lon": 17231947
-}
