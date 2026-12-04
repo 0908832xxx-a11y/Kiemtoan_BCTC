@@ -1,7 +1,7 @@
 {
-  "phien_ban": "1.19.0",
-  "ghi_chu": "Giao diện Kem xanh (nền nhạt ngả xanh dương), mọi hộp thoại cùng một kiểu; bảng chọn mẫu A810.3: tiêu đề đứng yên khi cuộn, cột khít bề ngang, đường kẻ dòng, màu chữ TK/GLV/Hệ số R; thông báo nạp KSNB nổi bật.",
-  "setup": "KiemToanBCTC-Setup-1.19.0.exe",
-  "sha256": "0e02a7143e8d291fb33e8157c91d20047cfb5466eb90c22275fce6d52f4abb21",
-  "co_lon": 17665791
+  "phien_ban": "1.19.1",
+  "ghi_chu": "Sửa lệch cột bảng chọn mẫu A810.3 (cột Hệ số R canh giữa đúng dưới tiêu đề; tiêu đề cột hẹp 2 dòng).",
+  "setup": "KiemToanBCTC-Setup-1.19.1.exe",
+  "sha256": "8033928e410ec91d91142a98e0f20d47b6f509679302959221b072c593087d1f",
+  "co_lon": 17664497
 }
