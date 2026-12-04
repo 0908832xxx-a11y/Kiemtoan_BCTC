@@ -1,7 +1,0 @@
-{
- "phien_ban": "1.12.1",
- "ghi_chu": "- Tiện ích Kiểm tra tính thuế TNCN: mỗi lần bấm đều mở hộp chọn bảng lương (không tự lấy file đã chọn lần trước).\n- Kết quả nhiều lần kiểm tra (T3, T5…) hiện cộng dồn trên tab Kết quả, lần mới nhất nằm trên cùng, có đường kẻ phân cách.",
- "setup": "KiemToanBCTC-Setup-1.12.1.exe",
- "sha256": "cf1b84dd3b52edc6301363e02f1f1535fa4d5c88b12a6462920873524d183d0c",
- "co_lon": 16966618
-}
