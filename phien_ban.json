@@ -1,7 +1,0 @@
-{
- "phien_ban": "1.14.0",
- "ghi_chu": "- Giao diện mới mặc định \"Ribbon Excel\": thanh Ribbon với nút lớn có biểu tượng chia nhóm (Hồ sơ / Trang chủ / Phân tích / Phần hành / Rà soát / Tiện ích), tab kết quả và tab nhóm Rà soát NV đặt ở đáy như sheet Excel, màu xanh lá.\n- Giữ lựa chọn giao diện \"Navy cổ điển\" (menu chữ, thanh tiêu đề navy, nút Phân tích CĐPS nổi bật): đổi tại Tiện ích → Phần mềm → Chọn giao diện; phần mềm tự khởi động lại và mở lại hồ sơ đang làm.\n- Cột trái hiện số phần hành đã làm / tổng theo nhóm.",
- "setup": "KiemToanBCTC-Setup-1.14.0.exe",
- "sha256": "655b963e665dc1cc2c7b84530c7c8587783f9ecd7b5736cdcc7fbec7c0f291f9",
- "co_lon": 17196265
-}
