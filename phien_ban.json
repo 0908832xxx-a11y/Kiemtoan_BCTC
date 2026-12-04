@@ -1,0 +1,7 @@
+{
+ "phien_ban": "1.13.0",
+ "ghi_chu": "- Tiện ích mới \"Rà soát nghiệp vụ bất thường & chi phí rủi ro\": quét toàn bộ NKC theo 7 nhóm A–G (tiền mặt từ 5 triệu, chi phí không được trừ/nhạy cảm, hạch toán lạ, sai kỳ, giá trị bất thường, lãi vay vượt 30% EBITDA, chi phí không có hóa đơn mua vào). Kết quả ghi 1 sheet \"Ra soat NV\" trong file NKC (giữ ý kiến KTV) và hiện bảng chia tab trên giao diện.\n- Mục Tiện ích chia 5 nhóm chức năng, có đường ngăn cách.\n- Tiện ích TNCN: mỗi lần bấm đều chọn bảng lương; kết quả cộng dồn, lần mới nhất trên cùng.",
+ "setup": "KiemToanBCTC-Setup-1.13.0.exe",
+ "sha256": "6fdfed98a391b2fe27387e2fbef59f61cbfb0197bd70e5a720dfa02b67f4e748",
+ "co_lon": 16983830
+}
