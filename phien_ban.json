@@ -1,7 +1,0 @@
-{
-  "phien_ban": "1.12.0",
-  "ghi_chu": "- Chuẩn hóa NKC tự dò cột + hộp xác nhận cột; tạo NKC mới từ mẫu trắng; CĐPS chỉ lấy TK chi tiết, có nguyên tệ.\n- Chuẩn hóa công nợ 131/331 chọn file nguồn ngoài, đọc .xls và mẫu 3TSoft nhiều dòng tiêu đề.\n- D300/E200: chi tiết theo đối tượng từ sheet 131/331 (TH/CT), tuổi nợ theo Mã CN.\n- Kiểm toán nhiều đợt: đợt n ghi *10.n, *10 giữa niên độ chỉ ghi số đầu kỳ; đối chiếu chéo.\n- Thực hiện lại: không nhân đôi khối/dòng KTV; ô KTV sửa chữ đen tự đổi tím.\n- Kiểm tra thuế TNCN có bảng so sánh nhanh; G 194 thống kê theo mã khách hàng.\n- Phân tích CĐPS / KQKD / BC tình hình TC nhanh hơn khoảng 16 lần.",
-  "setup": "KiemToanBCTC-Setup-1.12.0.exe",
-  "sha256": "fa8b3738f8ebe1eae3fdf56bbfb1428bf312efb9aebb915daed3096ad13fa75f",
-  "co_lon": 16966811
-}
