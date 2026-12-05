@@ -1,7 +1,7 @@
 {
-  "phien_ban": "2026.12.04",
-  "ghi_chu": "Tính năng mới: sheet CDKT, KQKD theo đúng mẫu B 01 - DN, B 02 - DN Thông tư 99/2025 (niên độ từ 2026). Khi mở Hồ sơ hoặc bấm BC tình hình TC / Xem KQKD mà NKC chưa có hoặc có sheet khác mẫu: báo chỗ khác, hỏi cập nhật; đồng ý thì sao lưu NKC, thêm sheet đúng mẫu có công thức tự động, sheet cũ đổi tên \"… khách cũ\" (chép Thuyết minh, số Năm trước). NKC mẫu, Tạo NKC trắng có sẵn 2 sheet mẫu mới. KQKD: tách thuế TNDN hoãn lại (mã 52, TK 8212); Chi phí đi vay (mã 24) lấy PS Nợ − PS Có TK 635 chi tiết lãi vay (6351).",
-  "setup": "KiemToanBCTC-Setup-2026.12.04.exe",
-  "sha256": "9f6f38a2d4899ec1039e591799ea1f8fdb2191bbf867259478cdc0e13df1b8a0",
-  "co_lon": 17562851
+  "phien_ban": "2026.12.05",
+  "ghi_chu": "Tính năng mới: chạy xong GLV, phân tích thì hỏi mở file kết quả (Enter = Mở file; có ô Không hỏi lại, bật lại ở Tiện ích); file NKC/GLV đang mở trong Excel thì phần mềm tạm dừng, chờ đóng file rồi làm tiếp (Hủy = không ghi gì); dòng trạng thái đang chạy chữ cam đậm. Sửa lỗi: sheet Trọng yếu trống không ghi được (nay: trống/khác mẫu thì lập lại, sheet cũ đổi tên A710 khách cũ; đúng mẫu mà sửa tay thì hỏi); tên chỉ tiêu trong bảng phân tích BC tình hình TC hiện sai cột.",
+  "setup": "KiemToanBCTC-Setup-2026.12.05.exe",
+  "sha256": "65cf26b018cfac661490d0dcfaad40f1a3b49ffba5b5d30724a5c735f252c8f6",
+  "co_lon": 17563729
 }
