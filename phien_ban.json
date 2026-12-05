@@ -1,7 +1,7 @@
 {
-  "phien_ban": "1.20.0",
-  "ghi_chu": "Rà soát nghiệp vụ: kiểm cặp đối ứng Nợ/Có theo Phụ lục II TT 99/2025 (niên độ từ 2026) và TT 200/2014 (trước 2026), có căn cứ từng mục; bỏ tiêu chí nghiệp vụ ≥ mức trọng yếu; nền bảng rà soát nhạt hơn.",
-  "setup": "KiemToanBCTC-Setup-1.20.0.exe",
-  "sha256": "e492133e8141da2bf49e4af188505417ac8ebbf98a504a9edb2f69923964b3d1",
-  "co_lon": 17536519
+  "phien_ban": "2026.12.01",
+  "ghi_chu": "Tính năng mới: đổi cách đặt số phiên bản sang năm.tháng.số thứ tự (2026.12.01). Chức năng giữ như bản 1.20.0.",
+  "setup": "KiemToanBCTC-Setup-2026.12.01.exe",
+  "sha256": "0c1d88d71d5486e4635eb6b9a4e5d520e380f52da1095a49103e44256805ca4c",
+  "co_lon": 17537833
 }
