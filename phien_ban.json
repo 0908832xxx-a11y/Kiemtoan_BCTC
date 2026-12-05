@@ -1,7 +1,7 @@
 {
-  "phien_ban": "2026.12.03",
-  "ghi_chu": "Tính năng mới: mở phần mềm là vào ngay màn hình Mở Hồ sơ; ô Tìm hồ sơ lọc khi gõ (không cần dấu – tên, MST, niên độ, đợt; Enter để mở khi còn 1 hồ sơ); hồ sơ gom theo công ty, xếp theo Ngày thực hiện (sheet Thông tin Cty, chưa nhập thì theo lần làm gần nhất), mỗi kỳ 1 dòng gọn – bấm vào để xem chi tiết, bấm đúp để mở.",
-  "setup": "KiemToanBCTC-Setup-2026.12.03.exe",
-  "sha256": "9c7998c6892d08552d36f41cc7c711372e352091dbeef3fe7687b09c1f0c000d",
-  "co_lon": 17540613
+  "phien_ban": "2026.12.04",
+  "ghi_chu": "Tính năng mới: sheet CDKT, KQKD theo đúng mẫu B 01 - DN, B 02 - DN Thông tư 99/2025 (niên độ từ 2026). Khi mở Hồ sơ hoặc bấm BC tình hình TC / Xem KQKD mà NKC chưa có hoặc có sheet khác mẫu: báo chỗ khác, hỏi cập nhật; đồng ý thì sao lưu NKC, thêm sheet đúng mẫu có công thức tự động, sheet cũ đổi tên \"… khách cũ\" (chép Thuyết minh, số Năm trước). NKC mẫu, Tạo NKC trắng có sẵn 2 sheet mẫu mới. KQKD: tách thuế TNDN hoãn lại (mã 52, TK 8212); Chi phí đi vay (mã 24) lấy PS Nợ − PS Có TK 635 chi tiết lãi vay (6351).",
+  "setup": "KiemToanBCTC-Setup-2026.12.04.exe",
+  "sha256": "9f6f38a2d4899ec1039e591799ea1f8fdb2191bbf867259478cdc0e13df1b8a0",
+  "co_lon": 17562851
 }
