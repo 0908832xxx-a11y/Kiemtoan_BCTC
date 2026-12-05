@@ -1,7 +1,7 @@
 {
-  "phien_ban": "1.19.1",
-  "ghi_chu": "Sửa lệch cột bảng chọn mẫu A810.3 (cột Hệ số R canh giữa đúng dưới tiêu đề; tiêu đề cột hẹp 2 dòng).",
-  "setup": "KiemToanBCTC-Setup-1.19.1.exe",
-  "sha256": "8033928e410ec91d91142a98e0f20d47b6f509679302959221b072c593087d1f",
-  "co_lon": 17664497
+  "phien_ban": "1.19.2",
+  "ghi_chu": "Mũi tên ô chọn màu xanh dương đậm, dễ nhận biết ô bấm được.",
+  "setup": "KiemToanBCTC-Setup-1.19.2.exe",
+  "sha256": "7abac07c53587fff81f5142447308adb6c45056258e7c4410ba87c1f9b0b479a",
+  "co_lon": 17665744
 }
