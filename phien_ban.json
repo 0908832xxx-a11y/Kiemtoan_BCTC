@@ -1,7 +1,7 @@
 {
-  "phien_ban": "2026.12.06",
-  "ghi_chu": "Tính năng mới: E 383 đọc tờ khai thuế nhà thầu 01/NTNN (XML) – ghi đúng số đơn vị đã khai, thêm cột KTV tính lại (kỳ từ 12/3/2026 theo TT 20/2026: giá NET quy đổi 1 lần GTGT + TNDN; trước đó theo TT 103/2014) và chênh lệch, đối chiếu sổ TK 3338; chưa nạp tờ khai thì giữ dòng công thức mẫu, ghi không phát sinh. E 381: công thức thuế TNCN 2026 (biểu 5 bậc, giảm trừ 15,5/6,2 triệu), bỏ dòng mẫu trống. Sửa lỗi: E 382 số dư TK 3334 trước/sau điều chỉnh ra 0 (nay lấy đúng dòng E 310), bỏ tự ghi bảng quyết toán TNDN.",
-  "setup": "KiemToanBCTC-Setup-2026.12.06.exe",
-  "sha256": "725de8b5c34ed276d741eaec5c80308261508405fd02a2c752e79c045fd8511f",
-  "co_lon": 17568122
+  "phien_ban": "2026.12.07",
+  "ghi_chu": "Sửa lỗi: phần mềm như bị treo, không mở lên được từ Taskbar khi đang thu nhỏ lúc chạy xong GLV/phân tích (hộp thoại \"Mở file?\" nằm ngoài màn hình và khóa cửa sổ chính). Nay phần mềm tự hiện cửa sổ trước khi hỏi, hộp thoại luôn nằm giữa màn hình và không khóa cửa sổ chính. Gồm toàn bộ nội dung bản 2026.12.06.",
+  "setup": "KiemToanBCTC-Setup-2026.12.07.exe",
+  "sha256": "2503cd3881a523c036e81f39a86732834e15a152a39f49559bb9402bdbfd85ca",
+  "co_lon": 17570452
 }
