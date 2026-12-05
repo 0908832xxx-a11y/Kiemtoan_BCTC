@@ -1,7 +1,7 @@
 {
-  "phien_ban": "2026.12.01",
-  "ghi_chu": "Tính năng mới: đổi cách đặt số phiên bản sang năm.tháng.số thứ tự (2026.12.01). Chức năng giữ như bản 1.20.0.",
-  "setup": "KiemToanBCTC-Setup-2026.12.01.exe",
-  "sha256": "0c1d88d71d5486e4635eb6b9a4e5d520e380f52da1095a49103e44256805ca4c",
-  "co_lon": 17537833
+  "phien_ban": "2026.12.02",
+  "ghi_chu": "Tính năng mới: phần mềm tự dọn ổ C khi mở – xóa bộ cài cập nhật đã cài xong, file tạm sót lại hơn 1 ngày, rút gọn nhật ký lỗi (loi.log) khi lớn hơn 1 MB. Kết quả dọn ghi ở Nhật ký.",
+  "setup": "KiemToanBCTC-Setup-2026.12.02.exe",
+  "sha256": "f415f760f9e4c67d9ffbd5635edd758180e606fa731fec4c685a97a625b5276b",
+  "co_lon": 17537900
 }
