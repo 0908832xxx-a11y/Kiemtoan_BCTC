@@ -1,7 +1,7 @@
 {
-  "phien_ban": "2026.12.05",
-  "ghi_chu": "Tính năng mới: chạy xong GLV, phân tích thì hỏi mở file kết quả (Enter = Mở file; có ô Không hỏi lại, bật lại ở Tiện ích); file NKC/GLV đang mở trong Excel thì phần mềm tạm dừng, chờ đóng file rồi làm tiếp (Hủy = không ghi gì); dòng trạng thái đang chạy chữ cam đậm. Sửa lỗi: sheet Trọng yếu trống không ghi được (nay: trống/khác mẫu thì lập lại, sheet cũ đổi tên A710 khách cũ; đúng mẫu mà sửa tay thì hỏi); tên chỉ tiêu trong bảng phân tích BC tình hình TC hiện sai cột.",
-  "setup": "KiemToanBCTC-Setup-2026.12.05.exe",
-  "sha256": "65cf26b018cfac661490d0dcfaad40f1a3b49ffba5b5d30724a5c735f252c8f6",
-  "co_lon": 17563729
+  "phien_ban": "2026.12.06",
+  "ghi_chu": "Tính năng mới: E 383 đọc tờ khai thuế nhà thầu 01/NTNN (XML) – ghi đúng số đơn vị đã khai, thêm cột KTV tính lại (kỳ từ 12/3/2026 theo TT 20/2026: giá NET quy đổi 1 lần GTGT + TNDN; trước đó theo TT 103/2014) và chênh lệch, đối chiếu sổ TK 3338; chưa nạp tờ khai thì giữ dòng công thức mẫu, ghi không phát sinh. E 381: công thức thuế TNCN 2026 (biểu 5 bậc, giảm trừ 15,5/6,2 triệu), bỏ dòng mẫu trống. Sửa lỗi: E 382 số dư TK 3334 trước/sau điều chỉnh ra 0 (nay lấy đúng dòng E 310), bỏ tự ghi bảng quyết toán TNDN.",
+  "setup": "KiemToanBCTC-Setup-2026.12.06.exe",
+  "sha256": "725de8b5c34ed276d741eaec5c80308261508405fd02a2c752e79c045fd8511f",
+  "co_lon": 17568122
 }
