@@ -1,7 +1,7 @@
 {
-  "phien_ban": "1.19.2",
-  "ghi_chu": "Mũi tên ô chọn màu xanh dương đậm, dễ nhận biết ô bấm được.",
-  "setup": "KiemToanBCTC-Setup-1.19.2.exe",
-  "sha256": "7abac07c53587fff81f5142447308adb6c45056258e7c4410ba87c1f9b0b479a",
-  "co_lon": 17665744
+  "phien_ban": "1.19.3",
+  "ghi_chu": "Sửa lỗi báo nhầm \"NKC chưa ở dạng chuẩn\" khi mã tài khoản có đuôi chữ (3312-NĐ, 1121-VTB…).",
+  "setup": "KiemToanBCTC-Setup-1.19.3.exe",
+  "sha256": "82d34311ac13c2b38935ca13edf05bf1d0bd19d84c60796edb1848b210e62feb",
+  "co_lon": 17470887
 }
