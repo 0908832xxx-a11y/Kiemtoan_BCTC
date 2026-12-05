@@ -1,7 +1,7 @@
 {
-  "phien_ban": "2026.12.02",
-  "ghi_chu": "Tính năng mới: phần mềm tự dọn ổ C khi mở – xóa bộ cài cập nhật đã cài xong, file tạm sót lại hơn 1 ngày, rút gọn nhật ký lỗi (loi.log) khi lớn hơn 1 MB. Kết quả dọn ghi ở Nhật ký.",
-  "setup": "KiemToanBCTC-Setup-2026.12.02.exe",
-  "sha256": "f415f760f9e4c67d9ffbd5635edd758180e606fa731fec4c685a97a625b5276b",
-  "co_lon": 17537900
+  "phien_ban": "2026.12.03",
+  "ghi_chu": "Tính năng mới: mở phần mềm là vào ngay màn hình Mở Hồ sơ; ô Tìm hồ sơ lọc khi gõ (không cần dấu – tên, MST, niên độ, đợt; Enter để mở khi còn 1 hồ sơ); hồ sơ gom theo công ty, xếp theo Ngày thực hiện (sheet Thông tin Cty, chưa nhập thì theo lần làm gần nhất), mỗi kỳ 1 dòng gọn – bấm vào để xem chi tiết, bấm đúp để mở.",
+  "setup": "KiemToanBCTC-Setup-2026.12.03.exe",
+  "sha256": "9c7998c6892d08552d36f41cc7c711372e352091dbeef3fe7687b09c1f0c000d",
+  "co_lon": 17540613
 }
