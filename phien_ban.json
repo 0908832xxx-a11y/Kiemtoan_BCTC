@@ -1,7 +1,7 @@
 {
-  "phien_ban": "1.19.4",
-  "ghi_chu": "Nhanh hơn: đọc chi tiết công nợ 6 phút → vài giây; thanh trạng thái ghi rõ sheet/dòng đang đọc, đồng hồ đã chạy; mở lại kết quả phân tích không phân tích lại (lưu file .ketqua cạnh NKC); tiêu đề giao diện gọn.",
-  "setup": "KiemToanBCTC-Setup-1.19.4.exe",
-  "sha256": "773b8a67fdb9b459ffb3e9f8ae5b688f7a2a3d3a39d9540891f18c78f4977642",
-  "co_lon": 17476160
+  "phien_ban": "1.20.0",
+  "ghi_chu": "Rà soát nghiệp vụ: kiểm cặp đối ứng Nợ/Có theo Phụ lục II TT 99/2025 (niên độ từ 2026) và TT 200/2014 (trước 2026), có căn cứ từng mục; bỏ tiêu chí nghiệp vụ ≥ mức trọng yếu; nền bảng rà soát nhạt hơn.",
+  "setup": "KiemToanBCTC-Setup-1.20.0.exe",
+  "sha256": "e492133e8141da2bf49e4af188505417ac8ebbf98a504a9edb2f69923964b3d1",
+  "co_lon": 17536519
 }
