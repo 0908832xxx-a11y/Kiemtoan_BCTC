@@ -1,0 +1,7 @@
+{
+  "phien_ban": "2026.12.14",
+  "ghi_chu": "Tính năng mới: nâng cấp toàn diện chức năng Rà soát Nhật ký chung (11 tab: Tổng hợp có bộ lọc Mức/Nhóm + 10 nhóm A–J); bổ sung đối chiếu tiền đề NKC–CĐPS, tồn quỹ tiền mặt âm (A5), ghi thẳng 421 (C8), thiếu đánh giá lại CLTG cuối kỳ (C9), bút toán thủ công cuối kỳ (D3), nhóm H (Rà soát doanh thu), nhóm I (Chi phí định kỳ, lương & BHXH, trích trước 335/352, khấu trừ TNCN NĐ 253/2026), nhóm J (Hạch toán trùng ngưỡng 10% SSBQ / ≤15 ngày & trùng số chứng từ); chuyển khối tính 30% EBITDA (NĐ 255/2026) sang GLV thuế TNDN (E 382).",
+  "setup": "KiemToanBCTC-Setup-2026.12.14.exe",
+  "sha256": "77b08bd626e500a0286c2c8dc07e429b88201da7fcc214e15b94a7e9b447b385",
+  "co_lon": 17217109
+}
