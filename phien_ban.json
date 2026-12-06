@@ -1,0 +1,7 @@
+{
+  "phien_ban": "2026.12.12",
+  "ghi_chu": "Sửa lỗi: mở rộng xóa sạch mọi tông nền xanh lá nhạt mẫu cũ (#EBF1DE, #EFF7EA, #E2EFDA…); quét vòng tham chiếu gián tiếp toàn workbook; chuẩn hóa nét liền mảnh cho bảng biến động VCSH trên F120; tô xanh lá sáng nghiêng không xuống dòng cho cả câu không phát sinh có sẵn trong mẫu (như F 190); bọc sạch mọi công thức ADD! đầu trang (kể cả H7) để không hiện số 0 và xóa đường kẻ ngang thừa giữa Soát xét 1 và Soát xét 2.",
+  "setup": "KiemToanBCTC-Setup-2026.12.12.exe",
+  "sha256": "5b1a3b418baa429232e2116fb713d291f67ff342478b693273692668c755049a",
+  "co_lon": 17211857
+}
