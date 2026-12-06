@@ -1,7 +1,0 @@
-{
-  "phien_ban": "2026.12.09",
-  "ghi_chu": "Sửa lỗi: căn giữa toàn bộ hộp thoại/cửa sổ phụ ngay giữa giao diện chính của phần mềm; giữ nguyên màu nền các ô sẵn có trên GLV, đưa dòng/ô chèn mới về mặc định không tô nền và chữ đen rồi áp lại quy tắc màu chữ nhận xét của phần mềm.",
-  "setup": "KiemToanBCTC-Setup-2026.12.09.exe",
-  "sha256": "90c6bb4def24eb307a52be08bf296796d0c6081cf19f96294c5b73e1d4749ae1",
-  "co_lon": 17650548
-}
