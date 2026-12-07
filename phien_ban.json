@@ -1,7 +1,0 @@
-{
-  "phien_ban": "2026.12.15",
-  "ghi_chu": "Sửa lỗi chức năng Rà soát Nhật ký chung: khắc phục lỗi AttributeError ('SoCai' object has no attribute 'cac_tk') ở nhóm C9 và I2, sửa đối chiếu tiền đề NKC–CĐPS theo TK chi tiết của CĐPS gốc và sửa biểu thức nhận diện khoảng năm ở nhóm H3.",
-  "setup": "KiemToanBCTC-Setup-2026.12.15.exe",
-  "sha256": "8a4d1896140e34f518e5cc5a72f0fc53ffaee38515eb447b32be6444a8e97560",
-  "co_lon": 17217048
-}
