@@ -1,0 +1,7 @@
+{
+  "phien_ban": "2026.12.16",
+  "ghi_chu": "Sửa lỗi & nâng cấp: (1) Rà soát NKC: kiểm đủ tháng Đợt 1 theo phạm vi thực tế NKC, chặn báo nhầm I4 vào kết chuyển 632/154, tự nhận bảng kê hóa đơn mua vào từ Hồ sơ kiểm toán, tab F gộp 1 dòng tính 30% EBITDA và loại lỗ tỷ giá 6351; (2) Chuẩn hóa FAST: mở file thiếu sharedStrings.xml/dimension, chuẩn hóa bảng CCDC 242 tách ĐK/Tăng & TK chờ phân bổ, chuẩn hóa Sổ công nợ FAST có cột Nợ/Có 1-2; (3) Chuẩn hóa NKC & CĐPS: dọn sạch AutoFilter/dòng ẩn/thông tin Trillions trong NKC_mau.xlsx, nâng cấp ghép cặp Nợ-Có khử lặp (PKT cuối tháng, BHTN 1%); (4) Hồ sơ & GLV: chỉ tạo thư mục GLV trống và tạo riêng từng file GLV phần hành cần làm, cập nhật đúng ADD (J2/J3/J4/J7) và xóa số liệu mẫu cũ G200/G300-400, ghi rõ khi 641 không phát sinh.",
+  "setup": "KiemToanBCTC-Setup-2026.12.16.exe",
+  "sha256": "8df345bf78dae0b6922065451a7f44e9d7dfdd68fe681e2d2c76275025bd41d9",
+  "co_lon": 17279306
+}
