@@ -1,0 +1,7 @@
+{
+  "phien_ban": "2026.12.20",
+  "ghi_chu": "Sửa lỗi: khắc phục lỗi tự nhận diện nhầm cột USD trống (toàn số 0) làm cột tiền ghi sổ khi đối chiếu NKC với CĐPS trong doc_du_lieu.py; chỉ chấm điểm cột tiền có phát sinh thực tế và ưu tiên giữ VND khi Thông tin Công ty đã khai VND.",
+  "setup": "KiemToanBCTC-Setup-2026.12.20.exe",
+  "sha256": "eea5c4c6478e2c92dd0fb24431b1404fad8dcf29511e63efe175274ec35467a0",
+  "co_lon": 17454218
+}
