@@ -1,0 +1,7 @@
+{
+  "phien_ban": "2026.12.27",
+  "ghi_chu": "Bản 2026.12.27: (1) Sửa giao diện Ribbon bị trống biểu tượng và cụt chữ (bổ sung biểu tượng mặc định, tăng chiều cao dải Ribbon và chiều rộng bọc chữ); (2) Sửa lỗi đổi giao diện gây treo file .exe do xung đột đường dẫn và biến môi trường PyInstaller khi tự khởi động lại; (3) Sửa báo sai cảnh báo 'CĐPS ≠ NKC' khi cột phát sinh CĐPS dùng công thức chưa lưu giá trị đệm, đồng thời thêm thanh cuộn ngang cho vùng hiển thị kết quả để tránh cắt mép bảng ở giao diện Navy; (4) Chuẩn hóa bộ đóng gói cài đặt Windows (.bat dùng python -m PyInstaller, NSIS trỏ icon trực tiếp KiemToanBCTC.exe,0 và làm mới Windows Icon Cache).",
+  "setup": "KiemToanBCTC_2026.12.27_Setup.exe",
+  "sha256": "f6adfb9197fff350b416efd8c0683180cc1f6a9709cb158d2df58d79ead6f475",
+  "co_lon": 24053586
+}
