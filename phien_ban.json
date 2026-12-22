@@ -1,8 +1,8 @@
 {
-  "phien_ban": "2026.12.31.52",
-  "ghi_chu": "Bản 2026.12.31.52 (gồm các bản .49 đến .52)\nTính năng mới:\n- Thực hiện lại GLV và Tổng hợp B410 giữ đủ ảnh, hình vẽ, hộp chữ, WordArt, biểu đồ.\n- Nhận cột sheet NKC linh hoạt (TKN/TKC, song ngữ, tiêu đề 2 dòng); chưa chắc thì hỏi xác nhận một lần.\n- File NKC không đọc được thì báo ngay khi chọn file, không đợi tới lúc phân tích.\n- Lập GLV nhanh hơn.\nSửa lỗi:\n- Nạp tờ khai, giấy nộp tiền dạng PDF không còn báo thiếu thư viện pypdf.\n- Kiểm đợt 2: E 291, E 391, G291.2 không còn mất dòng mẫu đợt 1; G191, G291.1 ghi đúng dòng.\n- Chưa có PM: G200, G191 không còn lấy cả tổng thể làm mẫu.\n- Lập lại GLV đã sửa dòng mẫu (vd E400) không còn bị dừng; bảng mẫu trên 400 dòng không còn lệch cột.\nLưu ý: GLV đợt 2 đã lập bằng bản cũ, anh/chị xem lại dòng mẫu ở E 291, E 391, G291.2.",
-  "setup": "KiemToanBCTC_2026.12.31.52_Setup.exe",
-  "sha256": "3ee20bc01461e4d6c2e88662f57683fbd5a81a8c9a9809dad5cdf61fc7edcb25",
-  "co_lon": 28955943,
-  "chu_ky": "d7481ee4794e622fb4583638a3ee1ee610800c67cf6ac55e96ccbbc40eb694d3d5ac96bbccc2f631fe222ac7e744534f486dae32fb8f4ca5ec5dc92443544605"
+  "phien_ban": "2026.12.31.53",
+  "ghi_chu": "Bản 2026.12.31.53 (gồm các bản .49 đến .53)\nMới ở bản .53:\n- Hộp thông báo dài, hộp xác nhận cột không còn bị khuất nút bấm; chữ quá dài thì có thanh cuộn.\nTính năng mới từ .49 đến .52:\n- Thực hiện lại GLV và Tổng hợp B410 giữ đủ ảnh, hình vẽ, hộp chữ, WordArt, biểu đồ.\n- Nhận cột sheet NKC linh hoạt (TKN/TKC, song ngữ, tiêu đề 2 dòng); file không đọc được thì báo ngay khi chọn.\n- Lập GLV nhanh hơn.\nSửa lỗi:\n- Nạp tờ khai, giấy nộp tiền dạng PDF không còn báo thiếu thư viện pypdf.\n- Kiểm đợt 2: E 291, E 391, G291.2 không còn mất dòng mẫu đợt 1; G191, G291.1 ghi đúng dòng.\n- Chưa có PM: G200, G191 không còn lấy cả tổng thể làm mẫu.\n- Lập lại GLV đã sửa dòng mẫu (vd E400) không còn bị dừng; bảng mẫu trên 400 dòng không còn lệch cột.\nLưu ý: GLV đợt 2 đã lập bằng bản cũ (trước .52), anh/chị xem lại dòng mẫu ở E 291, E 391, G291.2.",
+  "setup": "KiemToanBCTC_2026.12.31.53_Setup.exe",
+  "sha256": "df623e1bed2bbda61612961ad460360332a6b031fc88d5838657c38c72c3553c",
+  "co_lon": 28954786,
+  "chu_ky": "ff9802d99533c9bf720d18dab081d40bee4540eaed358b48b9a61166d9cb1449551acb580ab9ec9246854d1ab7f8b73cb32003e64d6cd121a4b3cc3a8f44000e"
 }
