@@ -1,8 +1,8 @@
 {
-  "phien_ban": "2026.12.31.60",
-  "ghi_chu": "Bản 2026.12.31.60 – điền bảng kiểm tra chi lương ở E 490\n- E 490 mục C.1.c: phần mềm tự kê theo từng tháng số trích lương, chi tiền mặt, chi tiền gửi, khấu trừ thuế TNCN, khấu trừ bảo hiểm.\n- Dưới bảng có dòng đối chiếu với số dư cuối kỳ TK 334; đối ứng khác được nêu tháng, tài khoản, số tiền.\n- E 490 mục 4: tự điền khấu trừ bảo hiểm, tạm ứng, thuế TNCN, khấu trừ khác của tháng cuối kỳ.\n- Danh mục công việc: danh sách file đã nạp hiện đủ tên file, trước đây chỉ thấy ô tick.",
-  "setup": "KiemToanBCTC_2026.12.31.60_Setup.exe",
-  "sha256": "6155c72b8fd739c042877a3be4cf930097c14b9e8a2ca8f028648db1c3e67d3f",
-  "co_lon": 29195527,
-  "chu_ky": "7c3c9772c098225d41163057615ccc8e495792d3dc13846be6c15b82954b87f9e2085cb33577f1795df9625c914208c1b166398263e7c9352e7f30957a5ff60c"
+  "phien_ban": "2026.12.31.61",
+  "ghi_chu": "Bản 2026.12.31.61 – sửa kiểm tra bảo hiểm của người nước ngoài\n- Người nước ngoài không đóng bảo hiểm thất nghiệp: trừ 9,5% là đúng, không còn báo thiếu 1%.\n- Trừ 10,5% thì báo trừ thừa 1%.\n- Thuế TNCN của người nước ngoài trừ đúng số bảo hiểm ghi trên bảng lương.",
+  "setup": "KiemToanBCTC_2026.12.31.61_Setup.exe",
+  "sha256": "c34ef315f04ef8af99bac24d885654f8470b2896a68494a4b61cd313779640ff",
+  "co_lon": 29193897,
+  "chu_ky": "8c3655a9ae3cb4fef7fabec8d73d927f72ad1ea2cadd3e53f25e240e7de2722d7a52c7b350a1e3e097271081952291ea17109392e1b27c1d2805a5e1b172f004"
 }
