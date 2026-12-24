@@ -1,8 +1,8 @@
 {
-  "phien_ban": "2026.12.31.57",
-  "ghi_chu": "Bản 2026.12.31.57 – đọc thêm mẫu bảng lương, nạp thông báo BHXH bản PDF, đối chiếu lên E 490, E 491\nBảng lương (phần hành Lương, E 490):\n- Đọc được bảng lương tiêu đề song ngữ Hoa – Việt và bảng lương người nước ngoài trả theo USD; mỗi xưởng một file, mỗi tháng một sheet, chọn nhiều file một lần.\n- Số lấy theo từng người rồi so với dòng cộng của bảng lương; lệch thì ghi vào phần Lưu ý ở E 440.\n- Chọn file xong báo ngay đọc được tháng nào; file chưa nhận ra mẫu thì nói rõ, không bỏ qua im lặng như trước.\nThông báo đóng BHXH mẫu C12-TS, file PDF (E 491):\n- Điền số phải đóng theo thông báo cho người Việt Nam và người nước ngoài, số còn phải đóng, số lao động, chứng từ nộp.\n- Nêu tháng khớp, tháng lệch, tháng thiếu thông báo và tiền lãi chậm đóng. Số trong file không khớp nhau thì dừng, không ghi.\n- Số đã chi nộp BHXH theo từng tháng lấy từ sổ kế toán.\nSửa lỗi:\n- E 490, E 491: tháng chưa có số thì không còn dấu đã kiểm ghi sẵn, không ra chênh lệch giả; độ rộng cột ghi đúng.\n- 16 file GLV mẫu đã bỏ hết số liệu, câu nhận xét ghi sẵn; sheet chưa làm để trống, không còn sót chữ của mẫu.\n- Sheet Chấm điểm của mọi phần hành: đầu trang ghi đúng tên khách hàng và niên độ của hồ sơ, không còn tên ghi sẵn trong mẫu.\n- Kiểm tra tính thuế TNCN: nhận các mẫu bảng lương trên; file có sheet rất rộng không còn chạy mãi không xong.",
-  "setup": "KiemToanBCTC_2026.12.31.57_Setup.exe",
-  "sha256": "b3d112beff88961839cd0da69894abee3210ddfcc7e13c015e95634f8e70a4fc",
-  "co_lon": 29152876,
-  "chu_ky": "f398d7601d7a8839dbdf305cd414ef427de1e4983ec35ccbd7fc79d735850dce935c9e6603bcd4eb20251a459749699432327d8c5be6c6d2c536bb6fb5e9e103"
+  "phien_ban": "2026.12.31.59",
+  "ghi_chu": "Bản 2026.12.31.59 – thêm Rà soát bảng lương\nThẻ Rà soát có nút mới Rà soát bảng lương:\n- Chọn file bảng lương, tick các sheet cần kiểm tra.\n- Tổng hợp từng tháng: số người, trực tiếp, gián tiếp, tổng lương, bảo hiểm, thuế, thực lĩnh.\n- Nêu dấu hiệu sai sót theo mức cao đến thấp: tăng ca, bảo hiểm, đoàn phí, thuế TNCN, thực lĩnh.\n- Ghi kết quả ra file Excel cạnh bảng lương; file gốc không bị sửa.\n- Người nước ngoài: từ 183 ngày có lương trong năm tính cư trú, dưới 183 ngày tính 20%.\nKèm theo: nạp được thông báo BHXH C12-TS mẫu QĐ 490 và file PDF gộp nhiều mã đơn vị.",
+  "setup": "KiemToanBCTC_2026.12.31.59_Setup.exe",
+  "sha256": "6989feed5015a0e4eab34a00ce328b27fdbe60b28d0d437d705bbb658327276a",
+  "co_lon": 29185746,
+  "chu_ky": "78aa3cf60e5a4d4c47c2c2da48bfc9e35f97e993e646fdb038e578a5310f14ff4e3ad9a82608a96180d1a1a3d25fb78e46106a4cd90e7be4c3a84fbd27edfe01"
 }
