@@ -1,8 +1,8 @@
 {
-  "phien_ban": "2026.12.31.59",
-  "ghi_chu": "Bản 2026.12.31.59 – thêm Rà soát bảng lương\nThẻ Rà soát có nút mới Rà soát bảng lương:\n- Chọn file bảng lương, tick các sheet cần kiểm tra.\n- Tổng hợp từng tháng: số người, trực tiếp, gián tiếp, tổng lương, bảo hiểm, thuế, thực lĩnh.\n- Nêu dấu hiệu sai sót theo mức cao đến thấp: tăng ca, bảo hiểm, đoàn phí, thuế TNCN, thực lĩnh.\n- Ghi kết quả ra file Excel cạnh bảng lương; file gốc không bị sửa.\n- Người nước ngoài: từ 183 ngày có lương trong năm tính cư trú, dưới 183 ngày tính 20%.\nKèm theo: nạp được thông báo BHXH C12-TS mẫu QĐ 490 và file PDF gộp nhiều mã đơn vị.",
-  "setup": "KiemToanBCTC_2026.12.31.59_Setup.exe",
-  "sha256": "6989feed5015a0e4eab34a00ce328b27fdbe60b28d0d437d705bbb658327276a",
-  "co_lon": 29185746,
-  "chu_ky": "78aa3cf60e5a4d4c47c2c2da48bfc9e35f97e993e646fdb038e578a5310f14ff4e3ad9a82608a96180d1a1a3d25fb78e46106a4cd90e7be4c3a84fbd27edfe01"
+  "phien_ban": "2026.12.31.60",
+  "ghi_chu": "Bản 2026.12.31.60 – điền bảng kiểm tra chi lương ở E 490\n- E 490 mục C.1.c: phần mềm tự kê theo từng tháng số trích lương, chi tiền mặt, chi tiền gửi, khấu trừ thuế TNCN, khấu trừ bảo hiểm.\n- Dưới bảng có dòng đối chiếu với số dư cuối kỳ TK 334; đối ứng khác được nêu tháng, tài khoản, số tiền.\n- E 490 mục 4: tự điền khấu trừ bảo hiểm, tạm ứng, thuế TNCN, khấu trừ khác của tháng cuối kỳ.\n- Danh mục công việc: danh sách file đã nạp hiện đủ tên file, trước đây chỉ thấy ô tick.",
+  "setup": "KiemToanBCTC_2026.12.31.60_Setup.exe",
+  "sha256": "6155c72b8fd739c042877a3be4cf930097c14b9e8a2ca8f028648db1c3e67d3f",
+  "co_lon": 29195527,
+  "chu_ky": "7c3c9772c098225d41163057615ccc8e495792d3dc13846be6c15b82954b87f9e2085cb33577f1795df9625c914208c1b166398263e7c9352e7f30957a5ff60c"
 }
