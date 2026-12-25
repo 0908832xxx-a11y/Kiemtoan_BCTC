@@ -1,8 +1,8 @@
 {
-  "phien_ban": "2026.12.31.61",
-  "ghi_chu": "Bản 2026.12.31.61 – sửa kiểm tra bảo hiểm của người nước ngoài\n- Người nước ngoài không đóng bảo hiểm thất nghiệp: trừ 9,5% là đúng, không còn báo thiếu 1%.\n- Trừ 10,5% thì báo trừ thừa 1%.\n- Thuế TNCN của người nước ngoài trừ đúng số bảo hiểm ghi trên bảng lương.",
-  "setup": "KiemToanBCTC_2026.12.31.61_Setup.exe",
-  "sha256": "c34ef315f04ef8af99bac24d885654f8470b2896a68494a4b61cd313779640ff",
-  "co_lon": 29193897,
-  "chu_ky": "8c3655a9ae3cb4fef7fabec8d73d927f72ad1ea2cadd3e53f25e240e7de2722d7a52c7b350a1e3e097271081952291ea17109392e1b27c1d2805a5e1b172f004"
+  "phien_ban": "2026.12.31.62",
+  "ghi_chu": "Bản 2026.12.31.62 – cập nhật bằng cách kéo thả bộ cài\n- Giao diện web: kéo file bộ cài thả vào cửa sổ phần mềm để cập nhật, không cần mạng. Dùng được với bộ cài từ bản 2026.12.31.62.\n- Phần mềm kiểm chữ ký số trong file, hỏi lưu Hồ sơ rồi mở bộ cài; các bước cài anh/chị bấm như trước.\n- File hỏng, file lạ, bản cũ hơn bản đang dùng: báo rõ, không cài.\n- Thả nhầm file khác vào cửa sổ: không còn bị trình duyệt mở mất trang phần mềm.\n- Cách cập nhật qua mạng giữ nguyên.",
+  "setup": "KiemToanBCTC_2026.12.31.62_Setup.exe",
+  "sha256": "e9934ffd9e0585df6111c752aeec590ea567c57bb76be69050dd9e408cc215db",
+  "co_lon": 29200707,
+  "chu_ky": "6bd5b30b261c1b0a5dfbd2ea0cd1014c30f02e0f1d934c368681025717e24b0974628f6af6401d1e355e19328d6728e0980087d59d632d44a4fcc9df7c84d00b"
 }
