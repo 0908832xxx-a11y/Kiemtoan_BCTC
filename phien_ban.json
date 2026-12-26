@@ -1,8 +1,8 @@
 {
-  "phien_ban": "2026.12.31.62",
-  "ghi_chu": "Bản 2026.12.31.62 – cập nhật bằng cách kéo thả bộ cài\n- Giao diện web: kéo file bộ cài thả vào cửa sổ phần mềm để cập nhật, không cần mạng. Dùng được với bộ cài từ bản 2026.12.31.62.\n- Phần mềm kiểm chữ ký số trong file, hỏi lưu Hồ sơ rồi mở bộ cài; các bước cài anh/chị bấm như trước.\n- File hỏng, file lạ, bản cũ hơn bản đang dùng: báo rõ, không cài.\n- Thả nhầm file khác vào cửa sổ: không còn bị trình duyệt mở mất trang phần mềm.\n- Cách cập nhật qua mạng giữ nguyên.",
-  "setup": "KiemToanBCTC_2026.12.31.62_Setup.exe",
-  "sha256": "e9934ffd9e0585df6111c752aeec590ea567c57bb76be69050dd9e408cc215db",
-  "co_lon": 29200707,
-  "chu_ky": "6bd5b30b261c1b0a5dfbd2ea0cd1014c30f02e0f1d934c368681025717e24b0974628f6af6401d1e355e19328d6728e0980087d59d632d44a4fcc9df7c84d00b"
+  "phien_ban": "2026.12.31.63",
+  "ghi_chu": "Bản 2026.12.31.63 – thư mục theo đợt, số theo NKC lập Báo cáo\n- Kiểm 2 đợt: GLV nằm ở thư mục Dot 1_<ngày>\\GLV, Dot 2_<ngày>\\GLV cạnh file NKC.\n- Đợt 2: phần mềm chép GLV đợt 1 sang thư mục đợt 2 rồi làm tiếp; GLV đợt 1 giữ nguyên.\n- Kiểm 1 lần cho cả năm: vẫn là thư mục GLV cạnh file NKC, không có thư mục đợt.\n- NKC lập Báo cáo: số và câu nhận xét ở ADD, sheet 10 đến 59 được thay theo số sau điều chỉnh.\n- Ô anh/chị đã sửa tay giữ nguyên và được liệt kê để kiểm tra lại.\n- Sheet chọn mẫu, sheet từ 60 trở lên và kết quả thống kê giữ số của lần kiểm.",
+  "setup": "KiemToanBCTC_2026.12.31.63_Setup.exe",
+  "sha256": "66152583d34f3ae7db9314eb682042bdc39692df04b614c073ddeafa5accf058",
+  "co_lon": 29215141,
+  "chu_ky": "be7050f7bc02e83f05855cbaf01b9cfa3584e04764c8bb432aeac0e3fe82a9be6d1a168ef24e99c10623abfec49ea1f24549d014355b7f0e5bff206fa3253801"
 }
